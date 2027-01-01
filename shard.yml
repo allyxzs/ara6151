@@ -1,0 +1,10 @@
+name: ara6151
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ARA 6151 · Organizer · Cycling & Slow Rides — Crystal core, local-first, trilingual (EN/PT/ES) leisure agent"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6151:
+    main: src/main.cr
